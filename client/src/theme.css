@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  /* Light: pale terminal paper */
+  --bg: #eceff1;
+  --surface: #ffffff;
+  --surface2: #f4f6f8;
+  --text: #14181d;
+  --dim: #5d6874;
+  --border: #d4dae0;
+  --accent: #b97e0a;
+  --up: #d92d20;
+  --down: #12805c;
+  --ma5: #e5488f;
+  --ma25: #1d9e57;
+  --ma75: #2563eb;
+  --radius: 8px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Dark: trading terminal */
+    --bg: #0b0e11;
+    --surface: #14181f;
+    --surface2: #1a1f28;
+    --text: #e8ecf1;
+    --dim: #8b94a3;
+    --border: #232a33;
+    --accent: #f0b429;
+    --up: #e5484d;
+    --down: #2f9e6e;
+    --ma5: #f472b6;
+    --ma25: #34d399;
+    --ma75: #60a5fa;
+  }
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
+
+.num {
+  font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
